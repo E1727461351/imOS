@@ -1,0 +1,191 @@
+[
+    {
+        "common-attrs": { 
+            "nodeName": "Cloud", 
+            "nodeType": "Cloud", 
+            "mac_address": "6e:47",
+            "nodeStatus": "dead"
+        },
+        "dcloud-node": { 
+            "serviceComponents": [ 
+                {
+                    "serviceName": "Quality Management Service"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": { 
+            "nodeName": "end1", 
+            "nodeType": "CX-5104U", 
+            "mac_address": "7a:9f",
+            "nodeStatus": "dead"
+        },
+        "edge-node": { 
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": { 
+            "nodeName": "end4", 
+            "nodeType": "CX-5104U", 
+            "mac_address": "03:dd",
+            "nodeStatus": "dead"
+        },
+        "edge-node": { 
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": { 
+            "nodeName": "end7", 
+            "nodeType": "CX-5104U", 
+            "mac_address": "83:17",
+            "nodeStatus": "dead"
+        },
+        "edge-node": { 
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": {
+            "nodeName": "end2", 
+            "nodeType": "SINUMERIK 828D", 
+            "mac_address": "63:f7",
+            "nodeStatus": "dead",
+            "edge": "end1",
+            "preNode": "0"
+        },
+        "end-node": {
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": {
+            "nodeName": "end3", 
+            "nodeType": "SINUMERIK 828D", 
+            "mac_address": "18:b5",
+            "nodeStatus": "dead",
+            "edge": "end1",
+            "preNode": "1"
+        },
+        "end-node": {
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": {
+            "nodeName": "end5", 
+            "nodeType": "SINUMERIK 828D", 
+            "mac_address": "54:a5",
+            "nodeStatus": "dead",
+            "edge": "end4",
+            "preNode": "0"
+        },
+        "end-node": {
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": {
+            "nodeName": "end6", 
+            "nodeType": "SINUMERIK 828D", 
+            "mac_address": "25:f5",
+            "nodeStatus": "dead",
+            "edge": "end4",
+            "preNode": "1"
+        },
+        "end-node": {
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": {
+            "nodeName": "end8", 
+            "nodeType": "SINUMERIK 828D",
+            "mac_address": "60:fd", 
+            "nodeStatus": "dead",
+            "edge": "end7",
+            "preNode": "0"
+        },
+        "end-node": {
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    },
+    {
+        "common-attrs": {
+            "nodeName": "end9", 
+            "nodeType": "SINUMERIK 828D",
+            "mac_address": "a7:23", 
+            "nodeStatus": "dead",
+            "edge": "end7",
+            "preNode": "1"
+        },
+        "end-node": {
+            "equipmentDataFields": [ 
+                {
+                    "rapidTraverse": "Double"
+                },
+                {
+                    "roughRetractAmount": "Double"
+                }
+            ]
+        }
+    }
+]

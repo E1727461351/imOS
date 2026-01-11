@@ -1,0 +1,313 @@
+{
+  "common_attrs_array": [
+    {
+      "nodeName": "Cloud",
+      "type": "cloud",
+      "status": "alive",
+      "mac_address": "6e:47",
+      "children": [
+        {
+          "nodeName": "end1",
+          "type": "edge",
+          "status": "alive",
+          "mac_address": "7a:9f",
+          "children": [
+            {
+              "nodeName": "end2",
+              "type": "device",
+              "status": "alive",
+              "mac_address": "63:f7",
+              "order": 1,
+              "edge": "end1"
+            },
+            {
+              "nodeName": "end3",
+              "type": "device",
+              "status": "dead",
+              "mac_address": "18:b5",
+              "order": 2,
+              "edge": "end1"
+            }
+          ]
+        },
+        {
+          "nodeName": "end4",
+          "type": "edge",
+          "status": "alive",
+          "mac_address": "03:dd",
+          "children": [
+            {
+              "nodeName": "end5",
+              "type": "device",
+              "status": "alive",
+              "mac_address": "54:a5",
+              "order": 1,
+              "edge": "end4"
+            },
+            {
+              "nodeName": "end6",
+              "type": "device",
+              "status": "alive",
+              "mac_address": "25:f5",
+              "order": 2,
+              "edge": "end4"
+            }
+          ]
+        },
+        {
+          "nodeName": "end7",
+          "type": "edge",
+          "status": "alive",
+          "mac_address": "83:17",
+          "children": [
+            {
+              "nodeName": "end8",
+              "type": "device",
+              "status": "alive",
+              "mac_address": "60:fd",
+              "order": 1,
+              "edge": "end7"
+            },
+            {
+              "nodeName": "end9",
+              "type": "device",
+              "status": "dead",
+              "mac_address": "a7:23",
+              "order": 2,
+              "edge": "end7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unique_node_data_array": [
+    {
+      "nodeName": "Cloud",
+      "type": "cloud",
+      "serviceComponents": [
+        {
+          "serviceName": "Quality Management Service"
+        }
+      ],
+      "Overall Equipment Effectiveness": 88,
+      "Capacity Utilization": 85
+    },
+    {
+      "nodeName": "end1",
+      "type": "edge",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 42.0
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 43.89
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 43.06
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 41.16
+        }
+      ]
+    },
+    {
+      "nodeName": "end4",
+      "type": "edge",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 42.16
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 47.39
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 47.76
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 49.31
+        }
+      ]
+    },
+    {
+      "nodeName": "end7",
+      "type": "edge",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 48.51
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 49.52
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 41.31
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 46.65
+        }
+      ]
+    },
+    {
+      "nodeName": "end2",
+      "type": "device",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 47.87
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 49.8
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 40.39
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 46.13
+        }
+      ]
+    },
+    {
+      "nodeName": "end3",
+      "type": "device",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 47.79
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 48.9
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 41.08
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 42.45
+        }
+      ]
+    },
+    {
+      "nodeName": "end5",
+      "type": "device",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 41.33
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 44.64
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 43.75
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 41.98
+        }
+      ]
+    },
+    {
+      "nodeName": "end6",
+      "type": "device",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 46.07
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 41.25
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 40.88
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 41.28
+        }
+      ]
+    },
+    {
+      "nodeName": "end8",
+      "type": "device",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 49.39
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 45.33
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 47.65
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 42.33
+        }
+      ]
+    },
+    {
+      "nodeName": "end9",
+      "type": "device",
+      "equipmentDataFields": [
+        {
+          "fieldName": "rapidTraverse",
+          "fieldType": 41.62
+        },
+        {
+          "fieldName": "roughRetractAmount",
+          "fieldType": 44.25
+        }
+      ],
+      "qualityDataFields": [
+        {
+          "fieldName": "upperSectionSize",
+          "fieldType": 44.41
+        },
+        {
+          "fieldName": "taperSize",
+          "fieldType": 44.02
+        }
+      ]
+    }
+  ]
+}

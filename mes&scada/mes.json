@@ -1,0 +1,101 @@
+[
+    {
+        "nodeName": "end1",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end2",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end3",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end4",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end5",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end6",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end7",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end8",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    },
+    {
+        "nodeName": "end9",
+        "qualityDataFields": [ 
+          {
+              "upperSectionSize": "Double" 
+          },
+          {
+              "taperSize": "Double"
+          }
+      ]
+    }
+]
